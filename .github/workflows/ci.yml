@@ -1,0 +1,13 @@
+name: Payment Ledger CI
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  ledger-ci-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "pipeline placeholder"
