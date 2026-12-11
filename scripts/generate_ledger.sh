@@ -7,7 +7,6 @@ target_dir="${1:-batches}"
 maintainer_id="241008792"
 high_value_limit=600
 
-# --- Validate the target directory -------------------------------------------
 if [[ ! -d "$target_dir" ]]; then
     echo "ERROR: target directory '$target_dir' does not exist." >&2
     exit 1
@@ -77,4 +76,3 @@ for category in "${!cat_tx[@]}"; do
 
     echo "-${category}: ${tx_count} transactions (\$${approved} approved, ${issues} issues) ${flag}"
 done | sort
-
