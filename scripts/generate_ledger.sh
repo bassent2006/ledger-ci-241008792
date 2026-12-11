@@ -77,4 +77,3 @@ for category in "${!cat_tx[@]}"; do
 
     echo "-${category}: ${tx_count} transactions (\$${approved} approved, ${issues} issues) ${flag}"
 done | sort
-
